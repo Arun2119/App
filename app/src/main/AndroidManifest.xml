@@ -1,0 +1,31 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.superappfinal">
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <application
+        android:allowBackup="true"
+        android:label="SuperApp"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:theme="@style/Theme.SuperApp">
+        <activity android:name=".ui.OnboardingActivity" />
+        <activity android:name=".ui.SplashActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".ui.LoginActivity" />
+        <activity android:name=".ui.OwnerDashboardActivity" />
+        <activity android:name=".ui.CustomerDashboardActivity" />
+        <activity android:name=".ui.AddRestaurantActivity" />
+        <activity android:name=".ui.RestaurantListActivity" />
+        <activity android:name=".ui.RestaurantDetailActivity" />
+        <activity android:name=".ui.AddMenuItemActivity" />
+        <activity android:name=".ui.MenuActivity" />
+        <activity android:name=".ui.QRActivity" />
+        <activity android:name=".ui.ScanActivity" />
+        <activity android:name=".ui.SettingsActivity" />
+        <receiver android:name=".ui.ReminderReceiver" />
+    </application>
+</manifest>

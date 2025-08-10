@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android='http://schemas.android.com/apk/res/android' android:orientation='vertical' android:layout_width='match_parent' android:layout_height='match_parent' android:padding='24dp' android:background='@color/base_bg'>
+  <TextView android:text='Welcome back 👋' android:textSize='22sp' android:textColor='@color/text_primary' android:layout_marginBottom='8dp'/>
+  <EditText android:id='@+id/etEmail' android:hint='Email' android:layout_width='match_parent' android:layout_height='wrap_content' android:inputType='textEmailAddress' android:backgroundTint='@color/divider'/>
+  <EditText android:id='@+id/etPassword' android:hint='Password' android:layout_width='match_parent' android:layout_height='wrap_content' android:inputType='textPassword' android:layout_marginTop='8dp'/>
+  <LinearLayout android:orientation='horizontal' android:layout_width='match_parent' android:layout_height='wrap_content' android:layout_marginTop='12dp'>
+    <Button android:id='@+id/btnLogin' android:layout_width='0dp' android:layout_weight='1' android:layout_height='wrap_content' android:text='Login' android:backgroundTint='@color/accent' android:textColor='@android:color/white'/>
+    <Button android:id='@+id/btnSignup' android:layout_width='0dp' android:layout_weight='1' android:layout_height='wrap_content' android:text='Sign up' android:layout_marginStart='8dp'/>
+  </LinearLayout>
+  <TextView android:id='@+id/tvSwitch' android:text='Switch to owner login' android:textColor='@color/text_secondary' android:layout_marginTop='12dp'/>
+</LinearLayout>

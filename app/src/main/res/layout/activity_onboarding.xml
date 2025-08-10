@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android='http://schemas.android.com/apk/res/android' android:orientation='vertical' android:gravity='center' android:layout_width='match_parent' android:layout_height='match_parent' android:padding='24dp' android:background='@color/base_bg'>
+  <TextView android:text='Welcome to SuperApp' android:textSize='22sp' android:textColor='@color/text_primary' android:layout_marginBottom='8dp'/>
+  <TextView android:text='Discover, reserve, and pre-order — all offline.' android:textColor='@color/text_secondary' android:layout_marginBottom='24dp'/>
+  <Button android:id='@+id/btnGetStarted' android:layout_width='match_parent' android:layout_height='wrap_content' android:backgroundTint='@color/accent' android:text='Get started' android:textColor='@android:color/white'/>
+</LinearLayout>

@@ -1,0 +1,7 @@
+<resources>
+  <style name="Theme.SuperApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    <item name="colorPrimary">@color/accent</item>
+    <item name="colorOnPrimary">@android:color/white</item>
+    <item name="android:windowBackground">@color/base_bg</item>
+  </style>
+</resources>

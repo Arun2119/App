@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android='http://schemas.android.com/apk/res/android' android:layout_width='match_parent' android:layout_height='match_parent'>
+  <LinearLayout android:orientation='vertical' android:padding='16dp' android:layout_width='match_parent' android:layout_height='wrap_content'>
+    <EditText android:id='@+id/etDish' android:hint='Dish Name' android:layout_width='match_parent' android:layout_height='wrap_content'/>
+    <EditText android:id='@+id/etDesc' android:hint='Description' android:layout_width='match_parent' android:layout_height='wrap_content' android:layout_marginTop='8dp'/>
+    <EditText android:id='@+id/etPrice' android:hint='Price' android:inputType='numberDecimal' android:layout_width='match_parent' android:layout_height='wrap_content' android:layout_marginTop='8dp'/>
+    <Button android:id='@+id/btnAddPhotoDish' android:layout_width='match_parent' android:layout_height='wrap_content' android:text='Add Photo for Dish' android:layout_marginTop='8dp'/>
+    <Button android:id='@+id/btnSaveDish' android:layout_width='match_parent' android:layout_height='wrap_content' android:text='Save Dish' android:backgroundTint='@color/accent' android:textColor='@android:color/white' android:layout_marginTop='12dp'/>
+  </LinearLayout>
+</ScrollView>
